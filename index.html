@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="relative">
+
+
+    <header>
+        <img src="./logo.png" alt="">
+
+    </header>
+
+
+    <main>
+        <section class="sec1">
+            <div class="container">
+                <div>
+                    <input class="btn1" type="search" placeholder="search your pokemon">
+                    <select name="" id="ab">
+                        <option value="az">A->Z</option>
+                        <option value="za">Z->A</option>
+                    </select>
+
+
+                    <select name="" id="kg">
+                        <option value="ip">sort kg up</option>
+                        <option value="down">sort kg down</option>
+                    </select>
+                    <button class="btn4" id="search-btn">search</button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="pokemon-container" id="pokemon-container">
+
+            </div>
+        </section>
+
+        <section>
+            <div id="infoPok"
+                class="absolute hidden top-0 right-0 z-10 bg-red-500 w-[20%] h-[100vh]  items-end flex-col  justify-start">
+                <button class="bg-black text-white p-4 id" id="close">x</button>
+
+
+            </div>
+        </section>
+    </main>
+
+
+
+
+
+    <script type="module" src="./pokemons.js"></script>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>

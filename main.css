@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+body {
+    background-color: rgba(33, 37, 41, 1);
+     font-family: "Open Sans", sans-serif;
+}
+
+
+header {
+    padding: 146px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+    background-color: white;
+}
+
+select{
+    background-color: wheat;
+}
+
+
+.container {
+    width: 1320px;
+    margin: auto;
+}
+
+
+.btn1 {
+    width: 209px;
+    height: 36px;
+    border-radius: 10px;
+}
+
+
+.btn2 {
+    width: 209px;
+    height: 36px;
+    border-radius: 10px;
+
+}
+
+
+.btn3 {
+    width: 209px;
+    height: 36px;
+    border-radius: 10px;
+
+}
+
+.btn4 {
+    width: 211px;
+    height: 38px;
+    border-radius: 8px;
+    background-color: rgba(25, 135, 84, 1);
+    color: white;
+}
+
+
+
+
+.pokemon-card {
+    background-color: rgba(255, 255, 0, 1);
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+
+}
+
+.pokemon-container {
+    display: flex;
+    flex-wrap: wrap;
+      width: 1320px;
+    margin: auto;
+    gap: 10px;
+        
+}
